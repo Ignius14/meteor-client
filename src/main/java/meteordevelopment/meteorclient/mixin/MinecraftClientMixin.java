@@ -93,6 +93,7 @@ public abstract class MinecraftClientMixin implements IMinecraftClient {
     private void onInit(CallbackInfo info) {
         MeteorClient.INSTANCE.onInitializeClient();
         firstFrame = true;
+        options.pauseOnLostFocus = false;
     }
 
     @Inject(at = @At("HEAD"), method = "tick")
